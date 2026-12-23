@@ -1,6 +1,7 @@
 [![](Wrathchild-BobbyFischer.png)](https://github.com/ivop/rc-archive/raw/master/authors/Wrathchild/Wrathchild-BobbyFischer.xex)
 [![](Wrathchild_C64_Budokan_Dojo.png)](https://github.com/ivop/rc-archive/raw/master/authors/Wrathchild/Wrathchild_C64_Budokan_Dojo.xex)
 [![](Wrathchild_C64_Pandora.png)](https://github.com/ivop/rc-archive/raw/master/authors/Wrathchild/Wrathchild_C64_Pandora.xex)
+[![](Wrathchild_ChineseHourglassSpider.png)](https://github.com/ivop/rc-archive/raw/master/authors/Wrathchild/Wrathchild_ChineseHourglassSpider.xex)
 [![](Wrathchild_DarkestHour_PAL.png)](https://github.com/ivop/rc-archive/raw/master/authors/Wrathchild/Wrathchild_DarkestHour_PAL.xex)
 [![](Wrathchild-EddieBass.png)](https://github.com/ivop/rc-archive/raw/master/authors/Wrathchild/Wrathchild-EddieBass.xex)
 [![](Wrathchild-Killers.png)](https://github.com/ivop/rc-archive/raw/master/authors/Wrathchild/Wrathchild-Killers.xex)
