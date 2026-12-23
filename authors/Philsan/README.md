@@ -67,6 +67,8 @@
 [![](Philsan_Pencils.png)](https://github.com/ivop/rc-archive/raw/master/authors/Philsan/Philsan_Pencils.xex)
 [![](Philsan_Peta_Wilson_2.png)](https://github.com/ivop/rc-archive/raw/master/authors/Philsan/Philsan_Peta_Wilson_2.xex)
 [![](Philsan_Peta_Wilson.png)](https://github.com/ivop/rc-archive/raw/master/authors/Philsan/Philsan_Peta_Wilson.xex)
+[![](Philsan_Planet_Dead%20%28NTSC%29.png)](https://github.com/ivop/rc-archive/raw/master/authors/Philsan/Philsan_Planet_Dead%20%28NTSC%29.xex)
+[![](Philsan_Planet_Dead%20%28PAL%29.png)](https://github.com/ivop/rc-archive/raw/master/authors/Philsan/Philsan_Planet_Dead%20%28PAL%29.xex)
 [![](Philsan_Quorra_2.png)](https://github.com/ivop/rc-archive/raw/master/authors/Philsan/Philsan_Quorra_2.xex)
 [![](Philsan_Quorra.png)](https://github.com/ivop/rc-archive/raw/master/authors/Philsan/Philsan_Quorra.xex)
 [![](Philsan_Renault5GTturbo.png)](https://github.com/ivop/rc-archive/raw/master/authors/Philsan/Philsan_Renault5GTturbo.xex)
