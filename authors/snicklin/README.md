@@ -1,3 +1,4 @@
+[![](GuineaPig_snicklin.png)](https://github.com/ivop/rc-archive/raw/master/authors/snicklin/GuineaPig_snicklin.xex)
 [![](snicklin_CloughBlueJumper.png)](https://github.com/ivop/rc-archive/raw/master/authors/snicklin/snicklin_CloughBlueJumper.xex)
 [![](snicklin_Keane_BW_d0.27.png)](https://github.com/ivop/rc-archive/raw/master/authors/snicklin/snicklin_Keane_BW_d0.27.xex)
 [![](snicklin_Keane_d2.75.png)](https://github.com/ivop/rc-archive/raw/master/authors/snicklin/snicklin_Keane_d2.75.xex)
