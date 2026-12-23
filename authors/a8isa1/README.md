@@ -1,5 +1,6 @@
 [![](a8isa1_54vette.png)](https://github.com/ivop/rc-archive/raw/master/authors/a8isa1/a8isa1_54vette.xex)
 [![](a8isa1_autumn_leaves.png)](https://github.com/ivop/rc-archive/raw/master/authors/a8isa1/a8isa1_autumn_leaves.xex)
+[![](a8isa1_azaleas_letterbox_NTSC.png)](https://github.com/ivop/rc-archive/raw/master/authors/a8isa1/a8isa1_azaleas_letterbox_NTSC.xex)
 [![](a8isa1_beach4.png)](https://github.com/ivop/rc-archive/raw/master/authors/a8isa1/a8isa1_beach4.xex)
 [![](a8isa1_bird_on_water_line4.0.png)](https://github.com/ivop/rc-archive/raw/master/authors/a8isa1/a8isa1_bird_on_water_line4.0.xex)
 [![](a8isa1_black_coffee.png)](https://github.com/ivop/rc-archive/raw/master/authors/a8isa1/a8isa1_black_coffee.xex)
