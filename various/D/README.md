@@ -47,6 +47,8 @@
 [![](DREAMHOUSE.png)](https://github.com/ivop/rc-archive/raw/master/various/D/DREAMHOUSE.xex)
 [![](DrinkGlas.png)](https://github.com/ivop/rc-archive/raw/master/various/D/DrinkGlas.xex)
 [![](DrSmith-Robot2.png)](https://github.com/ivop/rc-archive/raw/master/various/D/DrSmith-Robot2.xex)
+[![](dual_girl.png)](https://github.com/ivop/rc-archive/raw/master/various/D/dual_girl.xex)
+[![](dual_rain.png)](https://github.com/ivop/rc-archive/raw/master/various/D/dual_rain.xex)
 [![](DuckSeason.png)](https://github.com/ivop/rc-archive/raw/master/various/D/DuckSeason.xex)
 [![](dwarfquick.png)](https://github.com/ivop/rc-archive/raw/master/various/D/dwarfquick.xex)
 [![](DyingWorld.png)](https://github.com/ivop/rc-archive/raw/master/various/D/DyingWorld.xex)

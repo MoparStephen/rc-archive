@@ -1,6 +1,7 @@
 [![](HAL9000eyeb108.png)](https://github.com/ivop/rc-archive/raw/master/various/H/HAL9000eyeb108.xex)
 [![](HalfPintLittleHouse1.png)](https://github.com/ivop/rc-archive/raw/master/various/H/HalfPintLittleHouse1.xex)
 [![](Halle.png)](https://github.com/ivop/rc-archive/raw/master/various/H/Halle.xex)
+[![](Halloween_Pumpkin_2.png)](https://github.com/ivop/rc-archive/raw/master/various/H/Halloween_Pumpkin_2.xex)
 [![](HALLOWEEN.png)](https://github.com/ivop/rc-archive/raw/master/various/H/HALLOWEEN.XEX)
 [![](HarvestValley208.png)](https://github.com/ivop/rc-archive/raw/master/various/H/HarvestValley208.xex)
 [![](Harvey--.png)](https://github.com/ivop/rc-archive/raw/master/various/H/Harvey--.xex)

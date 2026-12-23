@@ -2,6 +2,7 @@
 [![](24c%20Curtis%20Jenny%20%282%29.png)](https://github.com/ivop/rc-archive/raw/master/various/0-9/24c%20Curtis%20Jenny%20%282%29.xex)
 [![](24c%20Curtis%20Jenny%20NTSC%20%282%29.png)](https://github.com/ivop/rc-archive/raw/master/various/0-9/24c%20Curtis%20Jenny%20NTSC%20%282%29.xex)
 [![](24HeuresduMans.png)](https://github.com/ivop/rc-archive/raw/master/various/0-9/24HeuresduMans.xex)
+[![](3moon.png)](https://github.com/ivop/rc-archive/raw/master/various/0-9/3moon.xex)
 [![](57Chevy.png)](https://github.com/ivop/rc-archive/raw/master/various/0-9/57Chevy.xex)
 [![](59Galaxy500.png)](https://github.com/ivop/rc-archive/raw/master/various/0-9/59Galaxy500.xex)
 [![](64G500.png)](https://github.com/ivop/rc-archive/raw/master/various/0-9/64G500.xex)

@@ -51,6 +51,7 @@
 [![](Cleopatra-ET.png)](https://github.com/ivop/rc-archive/raw/master/various/C/Cleopatra-ET.xex)
 [![](cliff.png)](https://github.com/ivop/rc-archive/raw/master/various/C/cliff.xex)
 [![](CloudCity.png)](https://github.com/ivop/rc-archive/raw/master/various/C/CloudCity.xex)
+[![](Clough.png)](https://github.com/ivop/rc-archive/raw/master/various/C/Clough.xex)
 [![](Colorado.png)](https://github.com/ivop/rc-archive/raw/master/various/C/Colorado.xex)
 [![](colormap.png)](https://github.com/ivop/rc-archive/raw/master/various/C/colormap.xex)
 [![](Colors_ciede_altirra.png)](https://github.com/ivop/rc-archive/raw/master/various/C/Colors_ciede_altirra.xex)

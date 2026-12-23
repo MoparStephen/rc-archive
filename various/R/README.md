@@ -3,6 +3,7 @@
 [![](RainbowLake.png)](https://github.com/ivop/rc-archive/raw/master/various/R/RainbowLake.xex)
 [![](RainbowReefNTSC.png)](https://github.com/ivop/rc-archive/raw/master/various/R/RainbowReefNTSC.xex)
 [![](RainbowReef.png)](https://github.com/ivop/rc-archive/raw/master/various/R/RainbowReef.xex)
+[![](Rainbow%20Walker%20%285-1-2016%20%232%29.png)](https://github.com/ivop/rc-archive/raw/master/various/R/Rainbow%20Walker%20%285-1-2016%20%232%29.xex)
 [![](RainforestCreek.png)](https://github.com/ivop/rc-archive/raw/master/various/R/RainforestCreek.xex)
 [![](Rakotzbrucke.png)](https://github.com/ivop/rc-archive/raw/master/various/R/Rakotzbrucke.xex)
 [![](Rayman.png)](https://github.com/ivop/rc-archive/raw/master/various/R/Rayman.xex)
