@@ -1,7 +1,7 @@
 # RastaConverter Archive
 
 * All images are created with [RastaConverter](https://github.com/ilmenit/RastaConverter).
-* Screenshots are generated with [atari800](https://github.com/atari800/atari800).
+* Screenshots are generated with [atari800](https://github.com/atari800/atari800). Images added in 2026 use Altirra, matched to the same palette.
 * The default palette is PAL. If a filename contains the letters NTSC (case ignored) the NTSC palette is used.
 * All images are sorted by their respective author. If a file is not labelled, it is sorted alphabetically in the '''various''' directory.
 * To contribute to this archive, fork, and send a pull request.
@@ -14,12 +14,12 @@
 
 | Type | Number | Percentage |
 | :--- | ---: | ---: |
-| Labelled | 1268 | 55.5% |
-| Unlabelled | 1016 | 44.5% |
-| Total | 2284 | 100% |
+| Labelled | 2969 | 74.1% |
+| Unlabelled | 1039 | 25.9% |
+| Total | 4008 | 100% |
 
 | Type | Number | Percentage |
 | :--- | ---: | ---: |
-| PAL | 2224 | 97.4% |
-| NTSC | 60 | 2.6% |
-| Total | 2284 | 100% |
+| PAL | 3670 | 91.6% |
+| NTSC | 338 | 8.4% |
+| Total | 4008 | 100% |
