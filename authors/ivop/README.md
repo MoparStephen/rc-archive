@@ -83,6 +83,7 @@
 [![](ivop_signor-rossi.png)](https://github.com/ivop/rc-archive/raw/master/authors/ivop/ivop_signor-rossi.xex)
 [![](ivop_stinking-badges.png)](https://github.com/ivop/rc-archive/raw/master/authors/ivop/ivop_stinking-badges.xex)
 [![](ivop_suicidal.png)](https://github.com/ivop/rc-archive/raw/master/authors/ivop/ivop_suicidal.xex)
+[![](ivop_superman_and_lois.png)](https://github.com/ivop/rc-archive/raw/master/authors/ivop/ivop_superman_and_lois.xex)
 [![](ivop_swan.png)](https://github.com/ivop/rc-archive/raw/master/authors/ivop/ivop_swan.xex)
 [![](ivop_technique.png)](https://github.com/ivop/rc-archive/raw/master/authors/ivop/ivop_technique.xex)
 [![](ivop_terminator.png)](https://github.com/ivop/rc-archive/raw/master/authors/ivop/ivop_terminator.xex)
