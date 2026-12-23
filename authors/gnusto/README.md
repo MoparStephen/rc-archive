@@ -1,3 +1,8 @@
 [![](gnusto-80s-ntsc.png)](https://github.com/ivop/rc-archive/raw/master/authors/gnusto/gnusto-80s-ntsc.xex)
 [![](gnusto-80s-pal.png)](https://github.com/ivop/rc-archive/raw/master/authors/gnusto/gnusto-80s-pal.xex)
+[![](gnusto_Fairfax_Raw6_PAL.png)](https://github.com/ivop/rc-archive/raw/master/authors/gnusto/gnusto_Fairfax_Raw6_PAL.xex)
+[![](gnusto_kevin_nash_beautyshot_NTSC.png)](https://github.com/ivop/rc-archive/raw/master/authors/gnusto/gnusto_kevin_nash_beautyshot_NTSC.xex)
+[![](gnusto_liara_ntsc.png)](https://github.com/ivop/rc-archive/raw/master/authors/gnusto/gnusto_liara_ntsc.xex)
 [![](gnusto_ww.png)](https://github.com/ivop/rc-archive/raw/master/authors/gnusto/gnusto_ww.xex)
+[![](gnutso_candy_ntsc.png)](https://github.com/ivop/rc-archive/raw/master/authors/gnusto/gnutso_candy_ntsc.xex)
+[![](gnutso_kevin_nash_head_NTSC.png)](https://github.com/ivop/rc-archive/raw/master/authors/gnusto/gnutso_kevin_nash_head_NTSC.xex)
